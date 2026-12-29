@@ -14,8 +14,8 @@ LEVELS = {
     "THIRD_QUARTILE": 3,
     "FOURTH_QUARTILE": 4,
 }
-COLORS = ["#ffffff", "#4d5663", "#7f8b9b", "#b9c1cc", "#f2f3f5"]
-SNAKE = "#cfa78c"
+COLORS = ["#ffffff", "#5d6b7e", "#8d9db2", "#b9c1cc", "#f2f3f5"]
+SNAKE = "#e0a880"
 PITCH = 15
 LEFT = 25
 TOP = 114
@@ -160,7 +160,7 @@ def headline(template, stats):
     parts = []
     for (value, label), width in zip(stats, widths):
         parts.append(draw(value, digits, x, 52, "#f5f6f8")[0])
-        parts.append(draw(label, letters, x, 76, "#a9acb5")[0])
+        parts.append(draw(label, letters, x, 76, "#d0d5dc")[0])
         x += width + gap
     return "".join(parts)
 
@@ -195,7 +195,7 @@ def board(cells):
         f'repeatCount="indefinite" calcMode="linear" path="{track}"/></rect>'
         for part, inset in reversed([(part, round(part * 0.4, 1)) for part in range(LENGTH)])
     )
-    grid = f'<path d="{"".join(empty)}" fill="#fff" fill-opacity=".07"/>'
+    grid = f'<path d="{"".join(empty)}" fill="#fff" fill-opacity=".1"/>'
     return grid + "".join(filled) + snake, "".join(styles)
 
 
@@ -211,14 +211,14 @@ def main():
     )
     body, styles = board(cells)
     title = f"{total} contributions in the last year, {overall} overall"
-    for theme, source in template["templates"].items():
-        output = (
-            source.replace("@@TITLE@@", title)
-            .replace("@@CSS@@", styles)
-            .replace("@@BODY@@", headline(template, stats) + body)
-        )
-        (ROOT / "assets" / f"activity-{theme}.svg").write_text(output)
-    print(f"{total} this year, {overall} overall, {repositories} repositories, {best} day streak")
+    output = (
+        template["template"]
+        .replace("@@TITLE@@", title)
+        .replace("@@CSS@@", styles)
+        .replace("@@BODY@@", headline(template, stats) + body)
+    )
+    (ROOT / "assets" / "activity.svg").write_text(output)
+    print(f"{total} in the last year, {overall} overall, {repositories} repositories, {best} day streak")
 
 
 if __name__ == "__main__":
