@@ -2,7 +2,7 @@
   <img src="https://i.redd.it/n8agw6z2smyb1.gif" width="100%" alt="Pixel art developer room at sunset" />
 </p>
 
-<p align="center"><img src="./assets/hero.svg" width="640" alt="Hi, I&#x27;m Aditya Thakur. Software Engineer, Full Stack Engineer, AI Engineer" /></p>
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Hi, I&#x27;m Aditya Thakur. Software Engineer, Full Stack Engineer, AI Engineer" /></p>
 
 <div align="center">
 
@@ -17,11 +17,11 @@ Final-year B.Tech student at SRM Institute of Science and Technology (SRMIST), K
 </div>
 
 <p align="center">
-  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="40" height="40" alt="Portfolio" /></a> &nbsp;
-  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="40" height="40" alt="LinkedIn" /></a> &nbsp;
-  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="40" height="40" alt="Email" /></a> &nbsp;
-  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="40" height="40" alt="X" /></a> &nbsp;
-  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="40" height="40" alt="Instagram" /></a>
+  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="46" height="46" alt="Portfolio" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="46" height="46" alt="LinkedIn" /></a> &nbsp;
+  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="46" height="46" alt="Email" /></a> &nbsp;
+  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="46" height="46" alt="X" /></a> &nbsp;
+  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="46" height="46" alt="Instagram" /></a>
 </p>
 
 <p align="center"><a href="#about-me">About</a> · <a href="#featured-engineering-projects">Projects</a> · <a href="#what-im-building-now">Now</a> · <a href="#professional-experience">Experience</a> · <a href="#technical-skills">Skills</a> · <a href="#research-and-education">Research</a> · <a href="#certifications-training-and-job-simulations">Certificates</a> · <a href="#leadership-community-and-hackathons">Leadership</a> · <a href="#beyond-engineering">Beyond</a> · <a href="#lets-connect">Contact</a></p>
@@ -35,7 +35,7 @@ My electronics background also informs my work in embedded systems and industria
 I believe in learning by building, testing, experimenting and revisiting earlier projects with better engineering approaches. I'm interested in full-stack development, backend and distributed systems, system design, applied machine learning, generative and agentic AI, cloud computing, and product engineering.
 
 <p align="center">
-  <img src="./assets/stats.svg" width="640" alt="Software projects: 15+. Software internships: 2. CGPA: 8.82/10. Research: IEEE conference paper presented" />
+  <img src="./assets/stats.svg" width="100%" alt="Software projects: 15+. Software internships: 2. CGPA: 8.82/10. Research: IEEE conference paper presented" />
 </p>
 
 My 15+ software projects count includes substantially different implementations of evolving projects and software I worked on during internships and collaborations; it does not imply that every project is a separate product, completed, or currently deployed.
@@ -45,7 +45,7 @@ My 15+ software projects count includes substantially different implementations 
 ## Featured engineering projects
 
 <p align="center">
-  <a href="https://distributed-job-scheduler-topaz.vercel.app/"><img src="./assets/relay.svg" width="640" alt="Relay — Distributed Job Scheduler · July 2026" /></a>
+  <a href="https://distributed-job-scheduler-topaz.vercel.app/"><img src="./assets/relay.svg" width="100%" alt="Relay — Distributed Job Scheduler · July 2026" /></a>
 </p>
 
 <details>
@@ -67,7 +67,7 @@ A PostgreSQL-backed job scheduling system with decoupled API, worker and schedul
 </details>
 
 <p align="center">
-  <a href="https://hire-sense-student-placement-predictor.vercel.app/"><img src="./assets/hiresense.svg" width="640" alt="HireSense — Explainable Student Placement Predictor · July–August 2026" /></a>
+  <a href="https://hire-sense-student-placement-predictor.vercel.app/"><img src="./assets/hiresense.svg" width="100%" alt="HireSense — Explainable Student Placement Predictor · July–August 2026" /></a>
 </p>
 
 <details>
@@ -88,7 +88,7 @@ An applied machine learning platform that predicts placement outcomes and explai
 </details>
 
 <p align="center">
-  <a href="https://github.com/Adityabt/Bovision"><img src="./assets/bovision.svg" width="640" alt="BOVISION — Explainable Cattle Breed Classification · February–May 2026" /></a>
+  <a href="https://github.com/Adityabt/Bovision"><img src="./assets/bovision.svg" width="100%" alt="BOVISION — Explainable Cattle Breed Classification · February–May 2026" /></a>
 </p>
 
 <details>
@@ -110,7 +110,7 @@ My academic minor project, combining computer vision, deep learning research and
 </details>
 
 <p align="center">
-  <a href="https://resqnet-1r7w.onrender.com/"><img src="./assets/resqnet.svg" width="640" alt="ResQNet — Offline-First Emergency Coordination · October–November 2026" /></a>
+  <a href="https://resqnet-1r7w.onrender.com/"><img src="./assets/resqnet.svg" width="100%" alt="ResQNet — Offline-First Emergency Coordination · October–November 2026" /></a>
 </p>
 
 <details>
@@ -132,7 +132,7 @@ An academic software prototype connecting citizens, volunteers and coordinators 
 </details>
 
 <p align="center">
-  <a href="https://algo-quizr.vercel.app/"><img src="./assets/algoquizr.svg" width="640" alt="AlgoQuizr — DSA Learning Platform · June 2026" /></a>
+  <a href="https://algo-quizr.vercel.app/"><img src="./assets/algoquizr.svg" width="100%" alt="AlgoQuizr — DSA Learning Platform · June 2026" /></a>
 </p>
 
 <details>
@@ -154,19 +154,19 @@ A complete rebuild of an earlier academic DSA quiz application into a modern ful
 ## What I'm building now
 
 <p align="center">
-  <img src="./assets/weather.svg" width="640" alt="Weather Nowcasting" />
+  <img src="./assets/weather.svg" width="100%" alt="Weather Nowcasting" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Adityabt/Orvyn"><img src="./assets/orvyn.svg" width="640" alt="ORVYN" /></a>
+  <a href="https://github.com/Adityabt/Orvyn"><img src="./assets/orvyn.svg" width="100%" alt="ORVYN" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Adityabt/portfolio"><img src="./assets/portfolio.svg" width="640" alt="Portfolio V3" /></a>
+  <a href="https://github.com/Adityabt/portfolio"><img src="./assets/portfolio.svg" width="100%" alt="Portfolio V3" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Adityabt/Envirosense"><img src="./assets/envirosense.svg" width="640" alt="EnviroSense" /></a>
+  <a href="https://github.com/Adityabt/Envirosense"><img src="./assets/envirosense.svg" width="100%" alt="EnviroSense" /></a>
 </p>
 
 <details>
@@ -221,7 +221,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 ## Professional experience
 
 <p align="center">
-  <img src="./assets/xyzon.svg" width="640" alt="MERN Stack Developer Intern — Xyzon Innovations Pvt. Ltd." />
+  <img src="./assets/xyzon.svg" width="100%" alt="MERN Stack Developer Intern — Xyzon Innovations Pvt. Ltd." />
 </p>
 
 #### MERN Stack Developer Intern — Xyzon Innovations Pvt. Ltd.
@@ -236,7 +236,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 **Projects worked on:** Learning Management System and website redesign initiatives.
 
 <p align="center">
-  <img src="./assets/bellwether.svg" width="640" alt="Web Developer Intern — Bellwether Business Solutions Pvt. Ltd." />
+  <img src="./assets/bellwether.svg" width="100%" alt="Web Developer Intern — Bellwether Business Solutions Pvt. Ltd." />
 </p>
 
 #### Web Developer Intern — Bellwether Business Solutions Pvt. Ltd.
@@ -252,7 +252,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 ## Technical skills
 
 <p align="center">
-  <img src="./assets/stack.svg" width="640" alt="Icons for 40 tools from the technical skills table" />
+  <img src="./assets/stack.svg" width="100%" alt="Icons for 40 tools from the technical skills table" />
 </p>
 
 <details>
@@ -297,7 +297,7 @@ PSBB Learning Leadership Academy, Bengaluru:
 ## Certifications, training and job simulations
 
 <p align="center">
-  <img src="./assets/certs.svg" width="640" alt="13 completed certificates by issuer, plus AWS Certified Cloud Practitioner in preparation" />
+  <img src="./assets/certs.svg" width="100%" alt="13 completed certificates by issuer, plus AWS Certified Cloud Practitioner in preparation" />
 </p>
 
 **Cloud certification in preparation:** AWS Certified Cloud Practitioner.
@@ -332,7 +332,7 @@ Job simulations and virtual training are separate from my two professional inter
 ## Leadership, community and hackathons
 
 <p align="center">
-  <img src="./assets/leadership.svg" width="640" alt="Leadership, community and hackathon highlights" />
+  <img src="./assets/leadership.svg" width="100%" alt="Leadership, community and hackathon highlights" />
 </p>
 
 - **Former Technical Lead — Software Quality Assurance Community (SQAC), SRMIST:** Progressed from Web Development Domain Technical Member to Associate Lead, Web Developer Lead and Technical Lead during my April 2025–June 2026 technical affiliation. Contributed to collaborative website development, technical team coordination, participant mentoring, hackathon planning and execution.
@@ -348,7 +348,7 @@ Job simulations and virtual training are separate from my two professional inter
 ## Beyond engineering
 
 <p align="center">
-  <img src="./assets/beyond.svg" width="640" alt="Karate, cricket, speedcubing, sport, art, music and gaming, cinema, languages" />
+  <img src="./assets/beyond.svg" width="100%" alt="Karate, cricket, speedcubing, sport, art, music and gaming, cinema, languages" />
 </p>
 
 I'm an enthusiast of sports, creative arts and analytical challenges.
@@ -364,7 +364,7 @@ I'm an enthusiast of sports, creative arts and analytical challenges.
 *Updated daily*
 
 <p align="center">
-  <img src="./assets/activity.svg" width="640" alt="GitHub contribution graph with a snake animation, contributions in the last year, overall contributions, repositories and longest streak. Updated daily" />
+  <img src="./assets/activity.svg" width="100%" alt="GitHub contribution graph with a snake animation, contributions in the last year, overall contributions, repositories and longest streak. Updated daily" />
 </p>
 
 [View my GitHub profile and contribution history](https://github.com/Adityabt)
@@ -374,10 +374,10 @@ I'm an enthusiast of sports, creative arts and analytical challenges.
 I'm open to early-career opportunities in software engineering, full-stack development, backend and distributed systems, and AI engineering.
 
 <p align="center">
-  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="40" height="40" alt="Portfolio" /></a> &nbsp;
-  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="40" height="40" alt="LinkedIn" /></a> &nbsp;
-  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="40" height="40" alt="Email" /></a> &nbsp;
-  <a href="https://github.com/Adityabt" title="GitHub"><img src="./assets/btn-github.svg" width="40" height="40" alt="GitHub" /></a> &nbsp;
-  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="40" height="40" alt="X" /></a> &nbsp;
-  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="40" height="40" alt="Instagram" /></a>
+  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="46" height="46" alt="Portfolio" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="46" height="46" alt="LinkedIn" /></a> &nbsp;
+  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="46" height="46" alt="Email" /></a> &nbsp;
+  <a href="https://github.com/Adityabt" title="GitHub"><img src="./assets/btn-github.svg" width="46" height="46" alt="GitHub" /></a> &nbsp;
+  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="46" height="46" alt="X" /></a> &nbsp;
+  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="46" height="46" alt="Instagram" /></a>
 </p>

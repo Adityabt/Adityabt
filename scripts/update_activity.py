@@ -18,7 +18,7 @@ COLORS = ["#ffffff", "#5d6b7e", "#8d9db2", "#b9c1cc", "#f2f3f5"]
 SNAKE = "#e0a880"
 PITCH = 15
 LEFT = 25
-TOP = 114
+TOP = 90
 STEP = 0.085
 LENGTH = 6
 YEAR_QUERY = """
@@ -159,8 +159,8 @@ def headline(template, stats):
     x = 30
     parts = []
     for (value, label), width in zip(stats, widths):
-        parts.append(draw(value, digits, x, 52, "#f5f6f8")[0])
-        parts.append(draw(label, letters, x, 76, "#d0d5dc")[0])
+        parts.append(draw(value, digits, x, 46, "#f5f6f8")[0])
+        parts.append(draw(label, letters, x, 68, "#e3e6eb")[0])
         x += width + gap
     return "".join(parts)
 
