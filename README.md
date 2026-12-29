@@ -17,18 +17,16 @@ Final-year B.Tech student at SRM Institute of Science and Technology (SRMIST), K
 </div>
 
 <p align="center">
-  <a href="https://chatbot-integrated-portfolio.vercel.app/"><img src="./assets/btn-portfolio.svg" width="18%" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/adityabt/"><img src="./assets/btn-linkedin.svg" width="18%" alt="Linkedin" /></a>
-  <a href="mailto:adityabt24@gmail.com"><img src="./assets/btn-email.svg" width="18%" alt="Email" /></a>
-  <a href="https://x.com/AdityaT1105"><img src="./assets/btn-x.svg" width="18%" alt="X" /></a>
-  <a href="https://www.instagram.com/adxtya.thakxr/"><img src="./assets/btn-instagram.svg" width="18%" alt="Instagram" /></a>
+  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="48" height="48" alt="Portfolio" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="48" height="48" alt="LinkedIn" /></a> &nbsp;
+  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="48" height="48" alt="Email" /></a> &nbsp;
+  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="48" height="48" alt="X" /></a> &nbsp;
+  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="48" height="48" alt="Instagram" /></a>
 </p>
 
-<p align="center"><a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#now">Now</a> · <a href="#experience">Experience</a> · <a href="#skills">Skills</a> · <a href="#research">Research</a> · <a href="#certs">Certificates</a> · <a href="#leadership">Leadership</a> · <a href="#beyond">Beyond</a> · <a href="#connect">Contact</a></p>
+<p align="center"><a href="#about-me">About</a> · <a href="#featured-engineering-projects">Projects</a> · <a href="#what-im-building-now">Now</a> · <a href="#professional-experience">Experience</a> · <a href="#technical-skills">Skills</a> · <a href="#research-and-education">Research</a> · <a href="#certifications-training-and-job-simulations">Certificates</a> · <a href="#leadership-community-and-hackathons">Leadership</a> · <a href="#beyond-engineering">Beyond</a> · <a href="#lets-connect">Contact</a></p>
 
-<a name="about"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg" /><img src="./assets/h-about-light.svg" width="100%" alt="About me" /></picture></h3>
+## About me
 
 I'm a final-year Electronics and Computer Engineering student at SRMIST (CGPA 8.82/10), with industry experience through two software development internships. I build software end to end: database-backed web applications, distributed job schedulers, explainable machine learning systems, offline-first platforms, and the interfaces that make these systems usable.
 
@@ -42,9 +40,7 @@ My 15+ software projects count includes substantially different implementations 
 
 **Open to:** SDE-1 / Software Engineer, Full Stack Engineer, Backend Software Engineer, AI Engineer and Product Engineer opportunities.
 
-<a name="projects"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-projects-dark.svg" /><img src="./assets/h-projects-light.svg" width="100%" alt="Featured engineering projects" /></picture></h3>
+## Featured engineering projects
 
 <a href="https://distributed-job-scheduler-topaz.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/relay-dark.svg" /><img src="./assets/relay-light.svg" width="100%" alt="Relay — Distributed Job Scheduler · July 2026" /></picture></a>
 
@@ -143,9 +139,7 @@ A complete rebuild of an earlier academic DSA quiz application into a modern ful
 
 </details>
 
-<a name="now"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-now-dark.svg" /><img src="./assets/h-now-light.svg" width="100%" alt="What I&#x27;m building now" /></picture></h3>
+## What I'm building now
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/weather-dark.svg" /><img src="./assets/weather-light.svg" width="100%" alt="Weather Nowcasting" /></picture>
 
@@ -168,9 +162,7 @@ A complete rebuild of an earlier academic DSA quiz application into a modern ful
 
 </details>
 
-<a name="more"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-more-dark.svg" /><img src="./assets/h-more-light.svg" width="100%" alt="More projects and collaborations" /></picture></h3>
+## More projects and collaborations
 
 <details>
 <summary>Personal, community and academic projects</summary>
@@ -206,9 +198,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 
 </details>
 
-<a name="experience"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-experience-dark.svg" /><img src="./assets/h-experience-light.svg" width="100%" alt="Professional experience" /></picture></h3>
+## Professional experience
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/xyzon-dark.svg" /><img src="./assets/xyzon-light.svg" width="100%" alt="MERN Stack Developer Intern — Xyzon Innovations Pvt. Ltd." /></picture>
 
@@ -235,9 +225,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 
 **Project worked on:** Decentralized Identity Platform.
 
-<a name="skills"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-skills-dark.svg" /><img src="./assets/h-skills-light.svg" width="100%" alt="Technical skills" /></picture></h3>
+## Technical skills
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" /><img src="./assets/stack-light.svg" width="100%" alt="Icons for 40 tools from the technical skills table" /></picture>
 
@@ -260,9 +248,7 @@ Portfolio and chatbot versions are listed to show distinct implementation work a
 
 </details>
 
-<a name="research"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-research-dark.svg" /><img src="./assets/h-research-light.svg" width="100%" alt="Research and education" /></picture></h3>
+## Research and education
 
 **B.Tech — Electronics and Computer Engineering**  
 SRM Institute of Science and Technology, Kattankulathur · August 2023–May 2027 (expected) · **CGPA: 8.82/10**
@@ -282,9 +268,7 @@ PSBB Learning Leadership Academy, Bengaluru:
 
 </details>
 
-<a name="certs"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-certs-dark.svg" /><img src="./assets/h-certs-light.svg" width="100%" alt="Certifications, training and job simulations" /></picture></h3>
+## Certifications, training and job simulations
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/certs-dark.svg" /><img src="./assets/certs-light.svg" width="100%" alt="13 completed certificates by issuer, plus AWS Certified Cloud Practitioner in preparation" /></picture>
 
@@ -317,9 +301,7 @@ PSBB Learning Leadership Academy, Bengaluru:
 
 Job simulations and virtual training are separate from my two professional internships.
 
-<a name="leadership"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-leadership-dark.svg" /><img src="./assets/h-leadership-light.svg" width="100%" alt="Leadership, community and hackathons" /></picture></h3>
+## Leadership, community and hackathons
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/leadership-dark.svg" /><img src="./assets/leadership-light.svg" width="100%" alt="Leadership, community and hackathon highlights" /></picture>
 
@@ -333,9 +315,7 @@ Job simulations and virtual training are separate from my two professional inter
 - **Top 10 team — Hack the Cosmos (April 2025):** Rhythmix.
 - **VARA Foundation, Bengaluru — Community Connect:** Completed 30 hours of volunteering through educational support, creative and sports activities, and engagement with visually impaired individuals.
 
-<a name="beyond"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-beyond-dark.svg" /><img src="./assets/h-beyond-light.svg" width="100%" alt="Beyond engineering" /></picture></h3>
+## Beyond engineering
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/beyond-dark.svg" /><img src="./assets/beyond-light.svg" width="100%" alt="Karate, cricket, speedcubing, sport, art, music and gaming, cinema, languages" /></picture>
 
@@ -347,20 +327,23 @@ I'm an enthusiast of sports, creative arts and analytical challenges.
 - **Other interests:** Football, badminton, table tennis, swimming, sketching, drawing, painting, visual design, gaming, music and cinema. Particularly enjoy thriller, mystery and science-fiction films.
 - **Languages:** English and Hindi (fluent); German (basic).
 
-<a name="activity"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-activity-dark.svg" /><img src="./assets/h-activity-light.svg" width="100%" alt="GitHub activity" /></picture></h3>
+## GitHub activity
 
 *Updated daily*
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" /><img src="./assets/activity-light.svg" width="100%" alt="GitHub contribution graph for the last year, updated daily" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" /><img src="./assets/activity-light.svg" width="100%" alt="GitHub contribution graph with a snake animation, contributions in the last year, overall contributions, repositories and longest streak. Updated daily" /></picture>
 
 [View my GitHub profile and contribution history](https://github.com/Adityabt)
 
-<a name="connect"></a>
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-connect-dark.svg" /><img src="./assets/h-connect-light.svg" width="100%" alt="Let&#x27;s connect" /></picture></h3>
+## Let's connect
 
 I'm open to early-career opportunities in software engineering, full-stack development, backend and distributed systems, and AI engineering.
 
-[Portfolio](https://chatbot-integrated-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/adityabt/) · [Email](mailto:adityabt24@gmail.com) · [GitHub](https://github.com/Adityabt) · [X](https://x.com/AdityaT1105) · [Instagram](https://www.instagram.com/adxtya.thakxr/)
+<p align="center">
+  <a href="https://chatbot-integrated-portfolio.vercel.app/" title="Portfolio"><img src="./assets/btn-portfolio.svg" width="48" height="48" alt="Portfolio" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/adityabt/" title="LinkedIn"><img src="./assets/btn-linkedin.svg" width="48" height="48" alt="LinkedIn" /></a> &nbsp;
+  <a href="mailto:adityabt24@gmail.com" title="Email"><img src="./assets/btn-email.svg" width="48" height="48" alt="Email" /></a> &nbsp;
+  <a href="https://github.com/Adityabt" title="GitHub"><img src="./assets/btn-github.svg" width="48" height="48" alt="GitHub" /></a> &nbsp;
+  <a href="https://x.com/AdityaT1105" title="X"><img src="./assets/btn-x.svg" width="48" height="48" alt="X" /></a> &nbsp;
+  <a href="https://www.instagram.com/adxtya.thakxr/" title="Instagram"><img src="./assets/btn-instagram.svg" width="48" height="48" alt="Instagram" /></a>
+</p>
